@@ -1,0 +1,23 @@
+{
+    "name": "noirapi/phpmd-ruleset",
+    "description": "Shared PHPMD 3 ruleset for the NoirAPI framework and its apps",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["phpmd", "ruleset", "noirapi", "static analysis"],
+    "authors": [
+        {
+            "name": "deba12",
+            "email": "int986@gmail.com",
+            "homepage": "https://github.com/deba12"
+        }
+    ],
+    "require": {
+        "phpmd/phpmd": "3.x-dev || ^3.0",
+        "pdepend/pdepend": "3.x-dev || ^3.0"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
